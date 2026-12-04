@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <title>Shadelight</title>
+  <desc>Banner oscuro con la frase hello world y una figura geométrica iluminada en violeta.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#10111e"/>
+      <stop offset="1" stop-color="#090a13"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".78" cy=".44" r=".53">
+      <stop stop-color="#312054" stop-opacity=".96"/>
+      <stop offset=".6" stop-color="#1d1635" stop-opacity=".57"/>
+      <stop offset="1" stop-color="#10111e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="facet-light" x1=".13" x2=".86" y1="0" y2="1">
+      <stop stop-color="#c2a9ff"/>
+      <stop offset="1" stop-color="#6743bc"/>
+    </linearGradient>
+    <linearGradient id="facet-mid" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#5a388d"/>
+      <stop offset="1" stop-color="#221542"/>
+    </linearGradient>
+    <linearGradient id="facet-dark" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#8c5cda"/>
+      <stop offset="1" stop-color="#251842"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#a492e2" stroke-opacity=".11"/>
+    </pattern>
+    <linearGradient id="grid-fade">
+      <stop offset=".32" stop-color="white" stop-opacity="0"/>
+      <stop offset=".8" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity=".36"/>
+    </linearGradient>
+    <mask id="grid-mask">
+      <rect width="1200" height="360" fill="url(#grid-fade)"/>
+    </mask>
+    <clipPath id="frame">
+      <rect width="1200" height="360" rx="22"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="url(#background)"/>
+    <rect width="1200" height="360" fill="url(#glow)"/>
+    <rect width="1200" height="360" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <g fill="none" stroke="#ad90f0">
+      <circle cx="916" cy="180" r="156" opacity=".22"/>
+      <circle cx="916" cy="180" r="130" opacity=".19"/>
+      <circle cx="916" cy="180" r="110" opacity=".22" stroke-dasharray="2 7"/>
+      <path d="M748 180h-24m384 0h-24M916 12V0m0 360v-12" opacity=".33"/>
+      <path d="m758 94 10 6m296 160 10 6M830 31l6 10m160 278 6 10M758 266l10-6m296-160 10-6M830 329l6-10M996 41l6-10" opacity=".39"/>
+    </g>
+    <path d="m916 64 100 61v110l-100 61-100-61V125Z" fill="#151025" stroke="#aa87f5" stroke-opacity=".73"/>
+    <path d="m916 64 100 61-100 63-100-63Z" fill="url(#facet-light)"/>
+    <path d="m816 125 100 63v108l-100-61Z" fill="url(#facet-mid)"/>
+    <path d="m1016 125-100 63v108l100-61Z" fill="url(#facet-dark)"/>
+    <path d="m816 125 100 63 100-63m-100 63v108m0-232v57m-100 4 100-4 100 4" fill="none" stroke="#e6d8ff" stroke-opacity=".46"/>
+    <path d="m816 235 100-54 100 54m-100-114v60" fill="none" stroke="#d2afff" stroke-opacity=".3" stroke-dasharray="3 5"/>
+    <circle cx="916" cy="188" r="4" fill="#effff7"/>
+    <circle cx="1072" cy="180" r="3" fill="#be9bff"/>
+    <circle cx="785" cy="180" r="2.5" fill="#8ef2ca"/>
+    <path d="M76 91h31" stroke="#8ef2ca" stroke-width="2"/>
+    <text x="76" y="200" fill="#faf6ff" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="108" letter-spacing="-5">Shadelight</text>
+    <text x="81" y="256" fill="#c9bce6" font-family="Consolas, Menlo, monospace" font-size="28">hello world.</text>
+    <rect x="290" y="235" width="14" height="24" rx="2" fill="#8ef2ca"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="359" rx="21.5" fill="none" stroke="#9280bc" stroke-opacity=".42"/>
+</svg>
