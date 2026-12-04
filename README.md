@@ -18,6 +18,17 @@ Desarrollo aplicaciones de escritorio para Windows. Me gusta convertir tareas re
 
 ## Actividad en GitHub
 
+<a href="https://github.com/Shadelight#js-contribution-activity-description">
+  <img width="575" src="https://streak-stats.demolab.com/?user=Shadelight&amp;locale=es&amp;timezone=America%2FLa_Paz&amp;theme=tokyonight&amp;card_width=575&amp;border_radius=8&amp;border=34304f&amp;ring=b49bff&amp;fire=8ef2ca&amp;currStreakLabel=b49bff" alt="Contribuciones totales, racha actual y racha más larga">
+</a>
+
+<a href="https://github.com/Shadelight#js-contribution-activity-description">
+  <img width="280" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shadelight&amp;theme=tokyonight" alt="Resumen de actividad pública en GitHub: estrellas, commits, pull requests e issues">
+</a>
+<a href="https://github.com/Shadelight?tab=repositories">
+  <img width="280" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shadelight&amp;theme=tokyonight" alt="Lenguajes principales por repositorio público">
+</a>
+
 [![Estrellas de IA Usage](https://img.shields.io/github/stars/Shadelight/ia-usage-bar?style=flat-square&label=IA%20Usage&color=7c3aed)](https://github.com/Shadelight/ia-usage-bar/stargazers)
 [![Estrellas de JARVIS](https://img.shields.io/github/stars/Shadelight/JARVIS?style=flat-square&label=JARVIS&color=7c3aed)](https://github.com/Shadelight/JARVIS/stargazers)
 
